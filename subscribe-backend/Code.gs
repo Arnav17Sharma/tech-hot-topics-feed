@@ -94,7 +94,8 @@ function doPost(e) {
     var now = new Date().toISOString();
     for (var r = 1; r < rows.length; r++) {
       if (String(rows[r][0]).toLowerCase() === email) {
-        sheet.getRange(r + 1, 2).setValue(time);
+        // Plain-text format first, or Sheets converts "09:00" to a time value.
+        sheet.getRange(r + 1, 2).setNumberFormat('@').setValue(time);
         sheet.getRange(r + 1, 3).setValue(tz);
         sheet.getRange(r + 1, 5).setValue(now);
         return jsonOut({ ok: true, updated: true });
@@ -102,6 +103,7 @@ function doPost(e) {
     }
     if (rows.length > 5000) return jsonOut({ ok: false, error: 'list full' });
     sheet.appendRow([email, time, tz, now, now]);
+    sheet.getRange(sheet.getLastRow(), 2).setNumberFormat('@').setValue(time);
     return jsonOut({ ok: true, updated: false });
   } finally {
     lock.releaseLock();
