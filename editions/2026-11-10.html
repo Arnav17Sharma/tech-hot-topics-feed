@@ -1,0 +1,105 @@
+<h1 style="font-family:Arial Black,Arial,sans-serif;font-size:42px;line-height:1.02;margin:16px 0 10px;">One model, two doors — Anthropic just split its best AI in half.</h1>
+<p style="font-size:18px;line-height:1.5;margin:0;">Claude Fable 5.2 is here, and it comes with a twin you probably cannot use. While Anthropic was busy tiering access, Google rolled out two new TPUs, Meta shipped a ten-cent agent model, Nvidia taught robots by letting them watch 100,000 hours of humans, and Goldman Sachs took the coding toys away from its bankers. Oh, and half the digests this morning are calling a March deal brand new. Let us sort the real news from the reruns.</p>
+<p style="color:#6B6558;font-family:Courier,monospace;font-size:13px;margin-top:12px;">Good morning, Arnav. Coffee in hand? Let us get into it.</p>
+
+
+<h2 style="margin-top:28px;"><span style="display:inline-block;background:#16130E;color:#FFFBF2;padding:6px 10px;font-family:Courier,monospace;">01</span> HEAT INDEX</h2>
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;">
+<p style="font-family:Courier,monospace;font-size:13px;margin:6px 0;">🔥 CLAUDE'S TWO-DOOR MODEL — 97</p><div style="background:#FFF3D6;border:2px solid #16130E;height:18px;"><div style="background:#FF5C28;height:18px;width:97%;"></div></div>
+<p style="font-family:Courier,monospace;font-size:13px;margin:14px 0 6px;">🧠 GOOGLE'S TPU ARMS RACE — 90</p><div style="background:#FFF3D6;border:2px solid #16130E;height:18px;"><div style="background:#FFC531;height:18px;width:90%;"></div></div>
+<p style="font-family:Courier,monospace;font-size:13px;margin:14px 0 6px;">💸 TEN-CENT AGENT CALLS — 86</p><div style="background:#FFF3D6;border:2px solid #16130E;height:18px;"><div style="background:#009B8A;height:18px;width:86%;"></div></div>
+<p style="font-family:Courier,monospace;font-size:13px;margin:14px 0 6px;">🤖 ROBOTS THAT LEARN BY WATCHING — 82</p><div style="background:#FFF3D6;border:2px solid #16130E;height:18px;"><div style="background:#2563EB;height:18px;width:82%;"></div></div>
+<p style="font-family:Courier,monospace;font-size:13px;margin:14px 0 6px;">🏦 GOLDMAN'S CODING-TOOL CLAMPDOWN — 76</p><div style="background:#FFF3D6;border:2px solid #16130E;height:18px;"><div style="background:#FF6B9D;height:18px;width:76%;"></div></div>
+</div>
+
+<h2 style="margin-top:28px;"><span style="display:inline-block;background:#16130E;color:#FFFBF2;padding:6px 10px;font-family:Courier,monospace;">02</span> THE STORIES</h2>
+
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;margin-bottom:16px;">
+<p style="font-family:Courier,monospace;font-size:12px;color:#FF5C28;font-weight:bold;">● FRONTIER MODELS · SOURCE: ANTHROPIC / SXF BRIEF / CNBC</p>
+<h3 style="font-size:22px;margin:8px 0;">Claude Fable 5.2 arrives — and its twin Mythos 5.2 is behind a velvet rope</h3>
+<p style="line-height:1.55;">Anthropic released Claude Fable 5.2 and Claude Mythos 5.2 on 9 November, and the twist is that they are the same underlying model with different rules. Fable is the one you can actually use: broadly available, priced at $8 per million input tokens and $40 per million output, with an optional fast mode at $16/$80, and output generation up to 30% faster than the previous version — about 20% cheaper than Fable 5.1, per CNBC's report. Mythos is the same brain with the safety filters loosened for cyber and life-science work, and it is reserved for approved organisations that pass Anthropic's Cyber Verification or Life Sciences Verification programmes. No verification, no Mythos.</p>
+<p style="line-height:1.55;">The launch demo is the kind of thing that stops a feed mid-scroll. In pre-release testing, Anthropic had Fable 5.2 coordinate more than 1,000 sub-agents for 8 days to build an entire operating system — drivers, disk, keyboard, network, file storage, windows and a login screen — and its launch benchmarks put it at 69.9% on agentic coding. Social media spent the whole of Monday arguing about it: the official teaser film from @claudeai racked up 25K likes on Instagram, users debated whether Fable 5.2 at high effort matches Opus 5.5 at max, and Microsoft confirmed it is already generally available in GitHub Copilot and Microsoft Foundry. Anthropic is positioning the model for long engineering and science work — long proofs, hardware projects, robotics — not chat.</p>
+<p style="background:#FFF3D6;border-left:5px solid #FFC531;padding:10px;"><b>★ TAKE:</b> Access policy is now part of the product. The frontier is no longer just "who has the best model" — it is who gets to use which version of it, and under what paperwork. Expect every lab to copy the two-door split.</p>
+<p><a href="https://sxf.si/brief/" style="color:#2563EB;">SXF Brief, 10 Nov →</a> · <a href="https://www.threads.com/@claudeai/post/DfiBPlOEQZG" style="color:#2563EB;">@claudeai launch film, Threads →</a></p>
+</div>
+
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;margin-bottom:16px;">
+<p style="font-family:Courier,monospace;font-size:12px;color:#009B8A;font-weight:bold;">● COMPUTE · SOURCE: GOOGLE / SXF BRIEF</p>
+<h3 style="font-size:22px;margin:8px 0;">Google's eighth-gen TPUs split in two: one to train, one to serve agents all day</h3>
+<p style="line-height:1.55;">Google announced TPU 8tx and TPU 8i Max on 9 November, two new members of its eighth-generation TPU portfolio — following the earlier TPU 8t and 8i. The naming is the message: 8tx is the training-oriented system, 8i Max is built for real-time agentic inference, the world where a single user request fans out into dozens of model calls, tool waits and unpredictable bursts. Google positions the whole portfolio for Gemini training and serving, cloud customer workloads and agentic systems, and says its TPU customer base is approaching 100 organisations.</p>
+<p style="line-height:1.55;">The strategic shift is that compute buying is moving away from one giant training run and toward continuous serving. Training favours huge synchronised computation; agent serving mixes prefill, token generation, tool waits and bursts, so the honest comparison is time to first token, cost per completed workflow and quota you can actually provision — not a peak-performance slide. An accelerator announcement is not the same as hardware you can book tomorrow.</p>
+<p style="background:#FFF3D6;border-left:5px solid #FFC531;padding:10px;"><b>★ TAKE:</b> The chip race is now an inference race. Whoever serves agents cheapest per completed task, not per training run, wins the next round of enterprise budgets.</p>
+<p><a href="https://sxf.si/brief/" style="color:#2563EB;">SXF Brief, 10 Nov →</a></p>
+</div>
+
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;margin-bottom:16px;">
+<p style="font-family:Courier,monospace;font-size:12px;color:#2563EB;font-weight:bold;">● EFFICIENT AI · SOURCE: META / SXF BRIEF</p>
+<h3 style="font-size:22px;margin:8px 0;">Meta's Muse Ember does the boring agent work for ten cents</h3>
+<p style="line-height:1.55;">Meta introduced Muse Ember on 9 November, its smallest and most efficient Muse model, and it is deliberately not trying to be the smartest model in the room. Ember is a multimodal specialist — text, images, audio and video — built for the repetitive work inside agents: tool calls, routing, extraction, coding subtasks and document processing. The price is the pitch: $0.10 per million input tokens and $0.50 per million output. One high-level request can generate dozens of underlying model calls, so shaving cents off each one compounds fast at production volume.</p>
+<p style="line-height:1.55;">The architecture Meta is selling is a division of labour: a powerful planning model up top, Ember executing the routine steps underneath. It only works if you test the handoff — structured-output compliance, tool-argument correctness, and escalation to the stronger model when Ember is out of its depth. A cheap token becomes expensive the moment bad routing makes the downstream agent redo work, so measure retries and human interventions, not just the sticker price.</p>
+<p style="background:#FFF3D6;border-left:5px solid #FFC531;padding:10px;"><b>★ TAKE:</b> Agent economics just became a routing problem. The winning stack is no longer one giant model doing everything — it is the right-sized model for each step, with a measured handoff between them.</p>
+<p><a href="https://sxf.si/brief/" style="color:#2563EB;">SXF Brief, 10 Nov →</a></p>
+</div>
+
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;margin-bottom:16px;">
+<p style="font-family:Courier,monospace;font-size:12px;color:#FF6B9D;font-weight:bold;">● ROBOTICS · SOURCE: NVIDIA / SXF BRIEF / CORL 2026</p>
+<h3 style="font-size:22px;margin:8px 0;">Nvidia's GR00T 2 learned to handle things by watching 100,000 hours of humans</h3>
+<p style="line-height:1.55;">At the Conference on Robot Learning on 9 November, Nvidia unveiled GR00T 2, a world-action robotics model built on its Cosmos platform, alongside Isaac Lab 3.0 and new open robotics benchmarks. The training diet is the story: a mix of robot data and human data, including 100,000 hours of human egocentric video. The model learns manipulation by watching how people handle objects, then transfers that to robot bodies — an attempt to close the simulation-to-reality gap that has kept robots in the lab.</p>
+<p style="line-height:1.55;">Nvidia's reported numbers: GR00T 2 completed at least one attempt on 40 of 50 tasks with no task-specific demonstrations, averaged 71% success with a single demonstration per task, and hit 95% with five demonstrations. Impressive — and still lab conditions. A robot that completes a task once is not a robot ready for an unattended production line; the real test is repeated runs, recovery after slips, and how often a human has to intervene. Watch for independent real-robot transfer results, not just the demo reel.</p>
+<p style="background:#FFF3D6;border-left:5px solid #FFC531;padding:10px;"><b>★ TAKE:</b> Manipulation is the next bottleneck, and the training data is now us. If robots learn by watching humans, the labs with the most human video — not the most robot arms — have the edge.</p>
+<p><a href="https://sxf.si/brief/" style="color:#2563EB;">SXF Brief, 10 Nov →</a></p>
+</div>
+
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;margin-bottom:16px;">
+<p style="font-family:Courier,monospace;font-size:12px;color:#FF5C28;font-weight:bold;">⚡ ALSO ON THE RADAR</p>
+<p style="line-height:1.55;margin:0;">Goldman Sachs has limited Claude Code and GitHub Copilot to its roughly 12,000 engineers, Bloomberg reported on 2 November — bankers and traders who had been vibe-coding for months lost access under October guidance, and the Hacker News thread passed 647 points and 368 comments by midday on 9 November. The security backdrop is ugly: researchers at Apiiro reported on 7 November that Claude Code's "Don't Ask Again" permission flow had put passwords into 1,122 public GitHub files, and tampered Claude Code extension builds sat in Cursor's marketplace for about 11 hours on 29–30 October, reaching up to 5,000 users before a clean build shipped. Anthropic took over roughly $3.4 billion of Caterpillar gas-generator orders — about 1.7 GW of power capacity agreed in late September — the Financial Times disclosed on 8 November. OpenAI put ChatGPT Enterprise on AWS Marketplace on 9 November, so big companies can now buy it through their existing cloud spend. Meta is taking Instagram's AI age detection global, and Google took over Crusoe's stalled Wyoming data-centre project with a $17 billion total state investment pledge. Alibaba's new Co-Design Bench tests coding agents on tasks that already failed in real user sessions — the top model fully solves only 26.4% of them, against 99%+ scores on lab benchmarks. And a caution from the digest pile: several briefings this morning headline "OpenAI buys Astral" as fresh news — the deal was actually announced on 19 March 2026. Eight months old, recirculating as new. Yesterday it was a February Claude launch doing the same trick. Check the date before you reshuffle your toolchain.</p>
+</div>
+
+<h2 style="margin-top:28px;"><span style="display:inline-block;background:#16130E;color:#FFFBF2;padding:6px 10px;font-family:Courier,monospace;">03</span> GITHUB TRENDING BOARD</h2>
+<div style="background:#16130E;color:#FFFBF2;border:2.5px solid #16130E;box-shadow:6px 6px 0 #FF5C28;padding:16px;">
+<p style="font-family:Courier,monospace;font-size:13px;color:#FFC531;">★ TRENDING 10 NOV 2026 · SKILLS TAKE THE CROWN</p>
+<p style="line-height:1.6;"><b>1. <a href="https://github.com/anthropics/skills" style="color:#FFC531;">anthropics/skills</a></b> — #1 today. Anthropic's official Agent Skills collection. +1,038 stars today.<br>
+<b>2. <a href="https://github.com/meta/astryx" style="color:#FFC531;">meta/astryx</a></b> — #2. Meta's internal design system, opened up: 150+ components, fully customisable and agent-ready. ★ 20,320, +3.3K today.<br>
+<b>3. <a href="https://github.com/sherlock-project/sherlock" style="color:#FFC531;">sherlock-project/sherlock</a></b> — #3. The username OSINT tool that checks one handle across 400+ social networks. +4.3K today — still the fastest gainer on the board.<br>
+<b>4. <a href="https://github.com/google-deepmind/mujoco" style="color:#FFC531;">google-deepmind/mujoco</a></b> — #4. The physics engine behind half the robotics demos you have seen. ★ 16.9K, +574 today.<br>
+<b>5. <a href="https://github.com/anthropics/claude-quickstarts" style="color:#FFC531;">anthropics/claude-quickstarts</a></b> — #5. Deployable starter apps for the Claude API. ★ 20,059, +551 today.<br>
+<b>6. <a href="https://github.com/garrytan/gbrain" style="color:#FFC531;">garrytan/gbrain</a></b> — #6. Garry Tan's opinionated OpenClaw/Hermes agent brain. ★ 32,203, +216 today.<br>
+<b>7. <a href="https://github.com/vercel-labs/agent-browser" style="color:#FFC531;">vercel-labs/agent-browser</a></b> — #7. The native Rust browser for AI agents. +916 today.<br>
+<b>8. <a href="https://github.com/ruvnet/RuView" style="color:#FFC531;">ruvnet/RuView</a></b> — #8. Turns commodity WiFi signals into real-time spatial intelligence and vital-sign monitoring — no cameras. ★ 103,528, +172 today.<br>
+<b>9. <a href="https://github.com/ZhuLinsen/daily_stock_analysis" style="color:#FFC531;">ZhuLinsen/daily_stock_analysis</a></b> — #9. LLM-powered multi-market stock analysis with scheduled runs. ★ 68,976, +506 today.</p>
+<p style="line-height:1.6;">Attention leader: <b>huamidev/GestaltX</b> — a SwiftUI iOS 27 app for editing MobileGestalt presets and region codes, gaining about +262 stars an hour, the fastest riser among brand-new repos.</p>
+<p style="color:#FFC531;font-family:Courier,monospace;font-size:13px;">Pattern: the chart is now a skills chart. Anthropic's own skills repo sits at #1, Jane Street's agent_skills gained +424 today, and the agent-tooling wave (browsers, quickstarts, agent brains) is not slowing down — while Sherlock keeps printing stars a full day after topping the board.</p>
+<p><a href="https://trendoday.com/github/trending/daily" style="color:#FFC531;">Trendoday GitHub trending, 10 Nov →</a> · <a href="https://ghtrends.dev/daily/" style="color:#FFC531;">ghtrends star velocity →</a></p>
+</div>
+
+<h2 style="margin-top:28px;"><span style="display:inline-block;background:#16130E;color:#FFFBF2;padding:6px 10px;font-family:Courier,monospace;">04</span> MAKE IT PRODUCTIVE</h2>
+<div style="background:#FFF3D6;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;">
+<h3 style="margin-top:0;">🚇 Your 20-minute commute loop</h3>
+<p style="line-height:1.55;"><b>Read (8 min):</b> Skim the Fable 5.2 story and the Goldman clampdown above — the two that change how you trust models and who gets to use them.<br>
+<b>Pick 1 idea (5 min):</b> Choose one — test Fable 5.2 against your current coding model on a real task, or audit your own GitHub for leaked secrets like Apiiro did.<br>
+<b>Save 1 action (7 min):</b> Write it down in your notes app with a date. No action, no credit.</p>
+<h3>💼 Try at work today</h3>
+<p style="line-height:1.55;">Split one agent workflow into plan and execute: let your big model plan, route the repetitive subtasks to a cheap small model, and measure the bill before and after. And check your team's Claude Code sandbox settings — Goldman's lesson is that the sandbox is off by default, and the people who most need guardrails are the ones least likely to turn them on.</p>
+<h3>🛠 Weekend side-project idea — ranked #1</h3>
+<p style="line-height:1.55;"><b>Build a plan-vs-execute agent router with a cost dashboard.</b> The Ember pattern is the whole game right now: big model plans, small model executes, and you show the savings per task in a live dashboard. One weekend, one real workflow of yours, real numbers — and you will understand agent economics better than any benchmark table can teach. Bonus: add a secrets scan of your own repos, Sherlock-style, while you are at it.</p>
+<h3>🙅 Hyped thing to ignore</h3>
+<p style="line-height:1.55;">"OpenAI buys Astral" — the headline all over this morning's digests. The deal was announced on 19 March 2026. It is eight months old and recirculating as fresh news, the same trick yesterday's digests pulled with a February Claude launch. Do not reshuffle your Python toolchain plans over it; uv, Ruff and ty are not changing this week.</p>
+<h3>✅ Checklist</h3>
+<p style="line-height:1.7;">☐ One idea picked from this briefing<br>
+☐ One action saved with a date<br>
+☐ Tried Fable 5.2 on one real coding task<br>
+☐ Scanned your own GitHub repos for leaked secrets<br>
+☐ Priced one agent workflow's cheap-model routing<br>
+☐ Skimmed the GR00T 2 robot demos</p>
+</div>
+
+<h2 style="margin-top:28px;"><span style="display:inline-block;background:#16130E;color:#FFFBF2;padding:6px 10px;font-family:Courier,monospace;">05</span> SOURCES</h2>
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;font-size:14px;line-height:1.7;">
+<p>Fable 5.2 + Mythos 5.2 + TPU 8tx/8i Max + Muse Ember + GR00T 2 + ChatGPT Enterprise on AWS · <a href="https://sxf.si/brief/" style="color:#2563EB;">sxf.si</a> · <a href="https://www.threads.com/@claudeai/post/DfiBPlOEQZG" style="color:#2563EB;">@claudeai on Threads</a> · <a href="https://www.instagram.com/reel/DfiBy_GOeMP/" style="color:#2563EB;">@claudeai on Instagram</a><br>
+Nvidia investigation follow-up + Instagram AI age checks + recirculated Claude launch · <a href="https://www.aifreshsignal.com/briefing/briefing-2026-11-09" style="color:#2563EB;">aifreshsignal.com</a> · <a href="https://teccurrent.com/articles/daily-brief-2026-11-09/" style="color:#2563EB;">teccurrent.com</a><br>
+Goldman Sachs Claude Code limits + secrets leak + tampered extension · <a href="https://www.saasbuzz.com/analysis/goldman-sachs-claude-code-limits" style="color:#2563EB;">saasbuzz.com</a> · <a href="https://dev.to/frankchu/12000-engineers-kept-claude-code-bankers-lost-it-2ala" style="color:#2563EB;">dev.to</a> · <a href="https://horizon.alchemylab.sh/briefing" style="color:#2563EB;">horizon.alchemylab.sh</a><br>
+Astral acquisition date check · <a href="https://openai.com/index/openai-to-acquire-astral/" style="color:#2563EB;">openai.com</a> · <a href="https://startups.rip/company/astral" style="color:#2563EB;">startups.rip</a><br>
+GitHub trending · <a href="https://trendoday.com/github/trending/daily" style="color:#2563EB;">trendoday.com</a> · <a href="https://ghtrends.dev/daily/" style="color:#2563EB;">ghtrends.dev</a> · <a href="https://gitdiscover.org/" style="color:#2563EB;">gitdiscover.org</a><br>
+Social pulse: Instagram / Threads / Facebook were dominated by the Fable 5.2 launch on 9 Nov — @claudeai's teaser film, Yahoo Finance, Platzi, The Rundown AI and dozens of creator carousels — with users debating Fable 5.2 vs Opus 5.5 and the $8/$40 pricing.</p>
+<p style="color:#6B6558;font-family:Courier,monospace;font-size:12px;">Figures are as reported by the sources above. Vendor benchmarks are company-reported, not independently verified; proposed deals and reported prices are not closed outcomes. See you tomorrow, same time — 9 AM IST. ☀</p>
+</div>

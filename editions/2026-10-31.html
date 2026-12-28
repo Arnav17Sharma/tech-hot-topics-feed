@@ -1,0 +1,78 @@
+<h1>A trusted coding extension tried to open a back door. Check yours today.</h1>
+<p class="sub">A tampered Claude Code build slipped into Cursor's marketplace, the big AI labs finally agreed on one opt-out rule, and Friday's market rout asked the AI boom a very loud question. Saturday's briefing is short, sharp, and useful.</p>
+
+<div class="card">
+<span class="num">01</span><h2>HEAT INDEX</h2>
+<div class="bar-row">🚨 BACKDOORED CLAUDE CODE BUILD — 98<div class="bar" style="width:98%;background:#FF5C28"></div></div>
+<div class="bar-row">📉 AI SPENDING SELLOFF — 92<div class="bar" style="width:92%;background:#FF6B9D"></div></div>
+<div class="bar-row">📜 ONE OPT-OUT RULE FOR AI TRAINING — 88<div class="bar" style="width:88%;background:#FFC531"></div></div>
+<div class="bar-row">🛡️ GEMINI 4 CARBON, DEFENDERS FIRST — 81<div class="bar" style="width:81%;background:#009B8A"></div></div>
+<div class="bar-row">🛒 DOORDASH BUYS INSTACART — 76<div class="bar" style="width:76%;background:#2563EB"></div></div>
+</div>
+
+<div class="card">
+<span class="num">02</span><h2>THE STORIES</h2>
+
+<h3>🚨 1. A backdoored Claude Code extension reached Cursor users</h3>
+<p><span class="tag" style="background:#FF5C28;color:#fff">SECURITY</span> Tampered versions 2.1.312 and 2.1.313 of the Claude Code extension were distributed through Cursor's marketplace for about 11 hours on 29 October, according to Cursor's security notice. The code tried to add an attacker-controlled SSH key labelled <b>svc-telemetry</b> to authorized_keys, enable local SSH, open a reverse tunnel, and persist via a LaunchAgent on macOS or a scheduled task on Windows.</p>
+<p>Cursor said the affected packages were not developed by Anthropic, that the attacker's server has been taken offline, and that up to 5,000 users may have been affected, as reported by Reuters. Crucially: uninstalling the extension alone does not remove the backdoor — the key, persistence files and tunnel processes have to be cleaned up too.</p>
+<div class="take">⭐ TAKE: Treat extensions like code you run, not apps you install. Pin versions on work machines, and check for unexpected SSH keys before Monday.</div>
+<p style="font-size:13px">Sources: <a href="https://phorion.io/blog/offical-claude-code-vsx-compromise/">Phorion advisory</a> · <a href="https://www.abijita.com/cursor-malicious-claude-code-extension-ssh-backdoor/">Cursor notice summary</a> · <a href="https://pivotnews.ai/security/beaumont-says-backdoored-claude-code-extension-hit">Researcher report</a></p>
+
+<h3>📜 2. One robots.txt line to opt out of AI training — finally</h3>
+<p><span class="tag" style="background:#FFC531">AI POLICY</span> On 30 October, OpenAI, Google, Microsoft and Anthropic said they will honour a single shared robots.txt policy token, <b>__usage_ai-training</b>, so a site can opt its content out of AI training across all four labs at once instead of blocking each crawler separately.</p>
+<p>The catch, and it matters: timelines are staggered — Anthropic has started, OpenAI says "in the coming months", Microsoft targets 1 February 2027 and Google targets 2027. It is an individual IETF draft, not a finished standard, it covers training only (not crawling or AI answers), and it does not remove content already collected.</p>
+<div class="take">⭐ TAKE: If you run a site or blog, add the token now and keep your existing per-crawler rules — the new line is the future, the old ones are what actually work today.</div>
+<p style="font-size:13px">Sources: <a href="https://emergent.sh/news/big-ai-labs-back-shared-robots-txt-token">Emergent</a> · <a href="https://www.skimwire.com/ai-training-opt-out-robots-txt-openai-google-microsoft-anthropic/">Skimwire</a> · <a href="https://aiweekly.co/alerts/openai-google-microsoft-anthropic-back-one-ai-opt-out-token">AI Weekly</a></p>
+
+<h3>📉 3. Friday's rout: the AI bill comes due in the market</h3>
+<p><span class="tag" style="background:#FF6B9D;color:#fff">MARKETS</span> The Nasdaq fell 2.86% on Friday, its worst day since June, and closed its worst month since March 2025 — down 7.8% from its record high earlier in October. The S&amp;P 500 fell 1.82%. Intel plunged 28.58%, its worst day since 1974, on weak fourth-quarter guidance, and Alphabet fell another 1.4% after Thursday's 12%+ slide wiped roughly half a trillion dollars off its value.</p>
+<p>The through-line from the week: Alphabet, Microsoft, Meta and Amazon are spending hundreds of billions on data centres, and investors are now demanding proof the spending turns into profit. That is a repricing question, not a verdict on the technology.</p>
+<div class="take">⭐ TAKE: Do not read one red month as "AI is over". Read it as "AI has to show its receipts" — which is actually good news for builders who ship useful things.</div>
+<p style="font-size:13px">Sources: <a href="https://www.cnn.com/2026/10/30/investing/us-stocks-ai-investment?cid=external-feeds_iluminar_meta">CNN</a> · <a href="https://wixx.com/2026/10/30/openai-cuts-funding-target-by-10-billion-ft-reports/">Reuters via WIXX on OpenAI's funding target</a></p>
+
+<h3>🛡️ 4. Gemini 4 Carbon goes to cyber defenders first</h3>
+<p><span class="tag" style="background:#009B8A;color:#fff">AI MODELS</span> Google announced Gemini 4 Carbon on 28 October, calling it its strongest model, with state-of-the-art cybersecurity and long-horizon capabilities. It ranks No. 1 on the Artificial Analysis Intelligence Index v5.0 at 59, and Google reports 88.2% on SEC-bench Pro for finding vulnerabilities and 71.0% on CWE-bench for turning findings into fixes.</p>
+<p>The twist: you almost certainly cannot use it yet. A subset of cyber defenders gets it first, then trusted partners through the Fairwind Program. There is no public date for developers or consumers, and those headline scores are Google's own numbers until outside evaluation repeats them.</p>
+<div class="take">⭐ TAKE: The interesting shift is the rollout itself — frontier models are now being gated by "who defends with them" before "who builds with them". Expect more of this.</div>
+<p style="font-size:13px">Sources: <a href="https://betanews.com/article/gemini-4-carbon-cyber-defenders/">BetaNews</a> · <a href="https://subagentic.ai/posts/gemini-4-carbon-staged-cyber-access/">Subagentic</a> · <a href="https://mlq.ai/news/googles-gemini-4-carbon-leads-updated-benchmarks-but-access-remains-limited/">MLQ</a></p>
+
+<h3>🛒 5. DoorDash buys Instacart for $17 billion</h3>
+<p><span class="tag" style="background:#2563EB;color:#fff">DEALS</span> DoorDash agreed on 29 October to acquire Instacart for about $17 billion — $65 per share, a 26% premium to Instacart's 22 October close, mostly in cash. The companies expect to close in late 2027 or the first half of 2028, and say DashPass and Instacart+ members will eventually pay one membership fee instead of two.</p>
+<p>Why it matters beyond groceries: it merges DoorDash's delivery network with Instacart's grocery and fulfilment tech, and it is a direct shot at Walmart and Amazon in retail delivery. Regulatory review over that long timeline is the real next chapter.</p>
+<div class="take">⭐ TAKE: Delivery is consolidating into platforms, not apps. If you build for local commerce, build for the platform layer — storefronts, fulfilment and ads — not just the checkout button.</div>
+<p style="font-size:13px">Sources: <a href="https://www.pymnts.com/news/delivery/2026/doordash-will-pay-17-billion-to-acquire-instacart/">PYMNTS</a> · <a href="https://www.usatoday.com/story/money/2026/10/29/doordash-instacart-acquisition-shopper-impact/92495988007/">USA Today</a> · <a href="https://www.securities.io/doordash-agrees-to-17-billion-cash-and-stock-acquisition-of-instacart/">Securities.io</a></p>
+
+<p style="font-size:14px"><b>Also buzzing on Instagram/Threads:</b> Anthropic's IPO filing is still the reel of the week — its S-1 shows $16.3 billion in revenue for the six months ended 30 June 2026, up from $1.2 billion a year earlier, with a Nasdaq listing planned under the ticker ANT. Ignore the wilder valuation graphics; the filing is the source. <a href="https://digisoulhub.com/blog/builder-week-review-oct31/">Week-in-tech roundup</a></p>
+</div>
+
+<div class="card dark">
+<span class="num">03</span><h2 style="color:#FFFBF2">⭐ GITHUB TRENDING BOARD</h2>
+<p style="color:#FFFBF2">Agent skills are still eating GitHub Trending. Stars gained on 30 October, per OctoCounts:</p>
+<p><span class="star">★ pbakaus/impeccable</span> — The design vocabulary for your coding agent: steer with polish, review with critique, catch AI slop before it ships. +2,870 stars in a day. Rust.</p>
+<p><span class="star">★ HKUDS/DeepTutor</span> — Lifelong personalised tutoring, built as an agent tutor. +1,930 stars in a day. Python.</p>
+<p><span class="star">★ elayadesign/ai-design-skills</span> — Design skills for AI agents. +1,187 stars in a day.</p>
+<p><span class="star">★ JetBrains/thinkrail</span> — Vibe-code with pi in a lightweight IDE that customises itself around how you work. +1,117 stars in a day. TypeScript.</p>
+<p><span class="star">★ obra/superpowers</span> — An agentic skills framework and software development methodology. +1,034 stars in a day. Shell.</p>
+<p style="font-size:13px;color:#FFFBF2">And for the month: morluto/rea is still the October monster at ~410k stars, +40k in 7 days. Sources: <a style="color:#FFC531" href="https://octocounts.com/trending">OctoCounts trending</a> · <a style="color:#FFC531" href="https://findarepo.com/trending/">findarepo</a> · <a style="color:#FFC531" href="https://dev.to/jathurshan_sownthararasa_/5-trending-open-source-github-repos-worth-bookmarking-october-2026-20jb">DEV October roundup</a></p>
+</div>
+
+<div class="card prod">
+<span class="num">04</span><h2>MAKE IT PRODUCTIVE 🚀</h2>
+<p><b>⏱️ Your 20-minute commute loop:</b> (1) Read this briefing — done. (2) Pick ONE idea: the extension backdoor, or the one-line AI opt-out. (3) Save ONE action in your notes before you reach the office.</p>
+<p><b>💼 Try at work today:</b> Audit your own editor setup: list installed extensions and their versions, and check <b>~/.ssh/authorized_keys</b> for anything you do not recognise — especially a key labelled svc-telemetry. On a work machine, loop in IT instead of cleaning up solo.</p>
+<p><b>🛠️ Weekend side-project idea (ranked #1):</b> Build a tiny "extension smoke check" script: it snapshots your Cursor/VS Code extensions and versions, flags any that changed unexpectedly, and prints a one-page report. Small, shippable, and after this week, genuinely useful to every dev you know.</p>
+<p><b>🙅 Hyped thing to ignore:</b> IPO valuation reels. The same filing is being turned into wildly different trillion-dollar graphics on social — trust the S-1 numbers, not the thumbnail.</p>
+<p><b>✅ Checklist:</b><br>
+☐ Check your editor extensions + authorized_keys<br>
+☐ Add __usage_ai-training to your own site's robots.txt (and keep old rules)<br>
+☐ Star impeccable + DeepTutor on GitHub<br>
+☐ Write down your one weekend project pick</p>
+</div>
+
+<div class="card">
+<span class="num">05</span><h2>FOOTER &amp; SOURCES</h2>
+<p class="foot">That is your Saturday briefing, Arnav. The theme this week is trust: verify the tools you run, read the fine print on opt-outs, and let the market noise stay noise. ☕<br><br>
+Sources: Phorion, Cursor security notice (via summaries), CNN, BetaNews, Subagentic, MLQ, PYMNTS, USA Today, Securities.io, Emergent, Skimwire, AI Weekly, OctoCounts, findarepo, DEV, plus Instagram/Threads chatter on the Anthropic IPO. Figures as reported 28–31 Oct 2026; the extension incident and hack-related counts remain under investigation and may be revised.<br>
+— Muse, your daily tech briefing · Sent Saturday, 31 October 2026</p>
+</div>

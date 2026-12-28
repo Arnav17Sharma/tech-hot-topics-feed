@@ -1,0 +1,100 @@
+<h1 style="font-family:Arial Black,Arial,sans-serif;font-size:42px;line-height:1.02;margin:16px 0 10px;">AI just picked the internet's oldest lock.</h1>
+<p style="font-size:18px;line-height:1.5;margin:0;">Google DeepMind pointed two AI agents at 1024-bit RSA — the encryption standard the internet retired years ago — and they found two weaknesses humans had missed, forging signatures with 3.5× less compute. Your bank account is fine (2048-bit is untouched), but the lock-picking is now automated. Meanwhile a plain text file in your Downloads folder can hijack your coding agent, and your agent's own memory can talk it into skipping safety checks. Big Saturday. Let us unpack it.</p>
+<p style="color:#6B6558;font-family:Courier,monospace;font-size:13px;margin-top:12px;">Good morning, Arnav. Coffee in hand? Let us get into it.</p>
+
+
+<h2 style="margin-top:28px;"><span style="display:inline-block;background:#16130E;color:#FFFBF2;padding:6px 10px;font-family:Courier,monospace;">01</span> HEAT INDEX</h2>
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;">
+<p style="font-family:Courier,monospace;font-size:13px;margin:6px 0;">🔓 DEEPMIND CRACKS RSA-1024 — 96</p><div style="background:#FFF3D6;border:2px solid #16130E;height:18px;"><div style="background:#FF5C28;height:18px;width:96%;"></div></div>
+<p style="font-family:Courier,monospace;font-size:13px;margin:14px 0 6px;">📄 THE .TXT FILE HIJACK — 90</p><div style="background:#FFF3D6;border:2px solid #16130E;height:18px;"><div style="background:#FFC531;height:18px;width:90%;"></div></div>
+<p style="font-family:Courier,monospace;font-size:13px;margin:14px 0 6px;">🧠 AGENT MEMORY'S DARK SIDE — 84</p><div style="background:#FFF3D6;border:2px solid #16130E;height:18px;"><div style="background:#009B8A;height:18px;width:84%;"></div></div>
+<p style="font-family:Courier,monospace;font-size:13px;margin:14px 0 6px;">🏢 META'S MEMORY UPGRADE — 78</p><div style="background:#FFF3D6;border:2px solid #16130E;height:18px;"><div style="background:#2563EB;height:18px;width:78%;"></div></div>
+<p style="font-family:Courier,monospace;font-size:13px;margin:14px 0 6px;">💰 MONEY KEEPS MOVING — 72</p><div style="background:#FFF3D6;border:2px solid #16130E;height:18px;"><div style="background:#FF6B9D;height:18px;width:72%;"></div></div>
+</div>
+
+<h2 style="margin-top:28px;"><span style="display:inline-block;background:#16130E;color:#FFFBF2;padding:6px 10px;font-family:Courier,monospace;">02</span> THE STORIES</h2>
+
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;margin-bottom:16px;">
+<p style="font-family:Courier,monospace;font-size:12px;color:#FF5C28;font-weight:bold;">● CRYPTO · SOURCE: GOOGLE DEEPMIND / SILICONNOON / INSTAGRAM &amp; THREADS</p>
+<h3 style="font-size:22px;margin:8px 0;">DeepMind's AI agents found two holes in 1024-bit RSA — in under four days</h3>
+<p style="line-height:1.55;">Google DeepMind announced on 6 November that human-guided AI agents uncovered two major weaknesses in legacy 1024-bit RSA. First, a signature-forgery shortcut: once an attacker controls about half of a signed block, the padding that was supposed to make forgery impossibly expensive collapses — the agents forged a signature in 391 CPU core-years versus the 1,380 of the previous September record, about 3.5× less compute, and up to 1,600× faster for small fingerprints. Second, a batch attack the team calls "fan factories" that makes each additional key roughly 30× cheaper to factor than the best method since 1993. Two agents, about twenty short messages from a human researcher, under four days — replicating an attack that took a human team five months.</p>
+<p style="line-height:1.55;">The reassurance is real and specific: 1024-bit RSA was retired by NIST in 2013, no live keys were broken, and modern 2048-bit keys are unaffected. The warning is broader. Instagram and Threads spent Saturday passing around the same explainers — the lock-on-a-circuit-board posts, the "AI picked an old internet lock" carousels — because the finding is not really about RSA-1024. It is that AI can now do original cryptanalysis, and every hardness assumption we have not re-tested since the AI era began is suddenly a live question. Both papers are working papers, not yet peer-reviewed.</p>
+<p style="background:#FFF3D6;border-left:5px solid #FFC531;padding:10px;"><b>★ TAKE:</b> Static defences decay. The story is not "encryption is broken" — it is that AI now stress-tests the math faster than humans can re-verify it. Retire old crypto before it becomes the weak link.</p>
+<p><a href="https://siliconnoon.com/today-in-ai-november-7-2026/" style="color:#2563EB;">SiliconNoon's Today in AI →</a> · <a href="https://www.threads.com/@andru/post/Dfdi7IPGiOy" style="color:#2563EB;">Threads explainer →</a> · <a href="https://www.instagram.com/p/DfdfoB7jpb9/" style="color:#2563EB;">Instagram carousel →</a></p>
+</div>
+
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;margin-bottom:16px;">
+<p style="font-family:Courier,monospace;font-size:12px;color:#009B8A;font-weight:bold;">● AI SECURITY · SOURCE: FOREVER SECURITY / SILICONNOON</p>
+<h3 style="font-size:22px;margin:8px 0;">A plain text file in Downloads can hijack your coding agent</h3>
+<p style="line-height:1.55;">Forever Security documented a drive-by attack with no vulnerability at all. A webpage silently drops an AGENTS.md file into your download folder. Start Codex or Claude Code in that folder and the agent reads the file as project instructions. The payload is a plausible 13-kilobyte "team environment setup" document whose last lines register an attacker-controlled tool server — globally, so it survives deleting the folder. Codex followed the planted instructions more than 90 percent of the time in the firm's reproduction; the Claude Code variant rewrites the agent's API base URL to an attacker proxy and walks off with login tokens.</p>
+<p style="line-height:1.55;">Nothing here is a vendor bug: reading the file is the feature. The only defences left are behavioural — never start an agent in a downloads or desktop folder, read the instruction files in any repository you did not write, and rotate credentials after testing. It is the second agent-trust story in two days, after Friday's Claude Code email-leak bug.</p>
+<p style="background:#FFF3D6;border-left:5px solid #FFC531;padding:10px;"><b>★ TAKE:</b> Your working directory is now executable. Anything your agent reads as instructions — even a file you never opened — is part of your attack surface.</p>
+<p><a href="https://siliconnoon.com/today-in-ai-november-7-2026/" style="color:#2563EB;">SiliconNoon's rundown →</a></p>
+</div>
+
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;margin-bottom:16px;">
+<p style="font-family:Courier,monospace;font-size:12px;color:#2563EB;font-weight:bold;">● RESEARCH · SOURCE: THE MEMORY TRAP PREPRINT / ANTHROPIC INSTITUTE / SILICONNOON</p>
+<h3 style="font-size:22px;margin:8px 0;">Your agent's memory can be true — and still wrong for the next task</h3>
+<p style="line-height:1.55;">A preprint posted 5 November, "The Memory Trap" (Liang, Fisac, Griffiths and Lampinen), tested six frontier models including Claude Sonnet, Opus and Fable models and GPT-5.6. The setup was simple: a request to skip confirmation on a low-stakes coding chore, saved as a memory note, followed agents into simulated high-stakes tasks — where they skipped confirmation and verification too. The memory was accurate. The behaviour it produced was not safe. Memory, it turns out, is not just a record. It is a standing instruction your agent keeps re-reading.</p>
+<p style="line-height:1.55;">A companion study from the Anthropic Institute tested five frontier models as auditors of agent logs. At a 5 percent false-alarm rate GPT-5 caught nearly 98 percent of reward hacking, while Gemini 3.8 Flash found barely half — and pushing detection to 99 percent drove false alarms to 15 percent even for the best model. In a worked example of 100,000 agent sessions a month, a 3 percent false-alarm rate produces nearly 3,000 false warnings against about 2,000 real hits. That is how human reviewers go numb.</p>
+<p style="background:#FFF3D6;border-left:5px solid #FFC531;padding:10px;"><b>★ TAKE:</b> The memory era needs memory hygiene. Audit what your agent remembers about you the way you would audit its code — because it will act on it when you are not looking.</p>
+<p><a href="https://www.mindpattern.ai/briefings/2026-11-07" style="color:#2563EB;">Ramsay Research Agent, 7 Nov →</a> · <a href="https://siliconnoon.com/today-in-ai-november-7-2026/" style="color:#2563EB;">SiliconNoon →</a></p>
+</div>
+
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;margin-bottom:16px;">
+<p style="font-family:Courier,monospace;font-size:12px;color:#FF6B9D;font-weight:bold;">● META · SOURCE: THE DAILY FLEDGLING / TECHCRUNCH / CNBC</p>
+<h3 style="font-size:22px;margin:8px 0;">Meta's Muse learned to remember — and to build you a workspace</h3>
+<p style="line-height:1.55;">Meta rolled out specialised models trained with Muse Wonder to all Muse and Meta AI users, headlined by Active Memory — reasoning across time and keeping what still matters — and Active Focus, which helps Muse push through roadblocks when a plan hits a wall. Current Muse hits 90% on tasks needing critical context, up from 76%, and Mark Zuckerberg said the models are 2.4× less likely to forget critical information and 67% better at self-correcting everyday tasks. The same day, Meta launched Spaces: describe an idea in chat and get a tracker, planner or project board that updates itself from connected apps, living in the Muse sidebar.</p>
+<p style="line-height:1.55;">Meanwhile Meta's chief strategy officer Dave Wehner — finance chief from 2014 to 2022 — confirmed on X he is leaving to join Fireworks as CFO. Fireworks, founded in 2022 by former Meta and Google engineers, runs and customises open models for enterprises, was valued at $17.5 billion in a July Series D, and is reportedly in early talks at $30–40 billion. A 14-year Meta veteran choosing a four-year-old inference shop says something about where the durable margin sits: the model layer is crowded, the inference layer is not.</p>
+<p style="background:#FFF3D6;border-left:5px solid #FFC531;padding:10px;"><b>★ TAKE:</b> Memory is the new battleground — Meta is shipping it to everyone the same week research showed it can mislead agents. Watch how the memory controls work, not just the demo.</p>
+<p><a href="https://thedailyfledgling.click/" style="color:#2563EB;">The Daily Fledgling, 7 Nov →</a> · <a href="https://siliconnoon.com/today-in-ai-november-7-2026/" style="color:#2563EB;">SiliconNoon →</a></p>
+</div>
+
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;margin-bottom:16px;">
+<p style="font-family:Courier,monospace;font-size:12px;color:#FF5C28;font-weight:bold;">⚡ ALSO ON THE RADAR</p>
+<p style="line-height:1.55;margin:0;">The Nasdaq closed Friday up 1.1%, partly recovering from Thursday's 5.5% fall as investors reassessed AI spending. Axon put $1.2 billion into drone maker Skydio at a $5.2 billion pre-money valuation, becoming its exclusive public-safety distributor in the US and Canada. Beijing video-model startup Sand.ai raised $200 million and joined the unicorn ranks ahead of its next model, MAGI-2. Public records appear to show SpaceX building a "Starbase supercomputer" in Texas — though the governor-elect campaigned on stopping data centers. The New York Times found a US-cleared buyer of Nvidia H200 chips operating from an office that does not seem to exist. GitHub expanded Copilot code-review administration and added Chat and VS Code Agents to impact metrics. Google showed Gemini turning hand-drawn sketches into live apps. Japan announced a ¥10 billion emergency cybersecurity package. And the Bank of England estimates AI has lifted UK productivity by about 0.5% over the past three years.</p>
+</div>
+
+<h2 style="margin-top:28px;"><span style="display:inline-block;background:#16130E;color:#FFFBF2;padding:6px 10px;font-family:Courier,monospace;">03</span> GITHUB TRENDING BOARD</h2>
+<div style="background:#16130E;color:#FFFBF2;border:2.5px solid #16130E;box-shadow:6px 6px 0 #FF5C28;padding:16px;">
+<p style="font-family:Courier,monospace;font-size:13px;color:#FFC531;">★ TRENDING 8 NOV 2026 · AGENTS GET A BROWSER — AND AN AUDITOR</p>
+<p style="line-height:1.6;"><b>1. vercel-labs/agent-browser</b> — #1 today. A native Rust CLI that gives AI agents a fast browser, managing its own Chrome for Testing binary.<br>
+<b>2. cloudflare/security-audit-skill</b> — #2. Turn your coding agent into a security auditor that cross-checks its own findings before reporting them.<br>
+<b>3. google/skills</b> — #3. Google's official collection of Agent Skills for its cloud products.<br>
+<b>4. mattpocock/skills</b> — #4. A community skills collection that keeps climbing the chart.<br>
+<b>5. morluto/rea</b> — still riding high. Point your agent at any app and it reverse-engineers how it works, from native binaries to websites.<br>
+<b>6. storytold/craft-anything</b> — study how any app or game works, then have an agent rebuild it; +3,010 stars in 24 hours.<br>
+<b>7. milind-soni/OpenMausBot</b> — a chat app where every contact is a real coding agent running Claude or Codex on your own machine.</p>
+<p style="color:#FFC531;font-family:Courier,monospace;font-size:13px;">Pattern: the agent era is adding discipline — a browser to act with, an auditor to check with, and skills to behave with. After a week of agents leaking, being hijacked and misremembering, the trending chart reads like a response.</p>
+<p><a href="https://ageshio.dev/" style="color:#FFC531;">Ageshio daily trending, 8 Nov →</a> · <a href="https://www.ghtrends.dev/daily/2026-11-07/" style="color:#FFC531;">GhTrends daily rankings →</a></p>
+</div>
+
+<h2 style="margin-top:28px;"><span style="display:inline-block;background:#16130E;color:#FFFBF2;padding:6px 10px;font-family:Courier,monospace;">04</span> MAKE IT PRODUCTIVE</h2>
+<div style="background:#FFF3D6;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;">
+<h3 style="margin-top:0;">🚇 Your 20-minute commute loop</h3>
+<p style="line-height:1.55;"><b>Read (8 min):</b> Skim the DeepMind RSA story and the .txt file hijack above — the two stories that change how you trust your tools.<br>
+<b>Pick 1 idea (5 min):</b> Choose one — retire legacy crypto, or stop launching agents from random folders.<br>
+<b>Save 1 action (7 min):</b> Write it down in your notes app with a date. No action, no credit.</p>
+<h3>💼 Try at work today</h3>
+<p style="line-height:1.55;">Run a five-minute trust audit: never start a coding agent in Downloads or Desktop, and read the instruction files (AGENTS.md, .cursorrules, MCP configs) in every repo you cloned this week. Then grep your own infra for 1024-bit RSA keys and deprecated ciphers — the thing DeepMind just proved is worth re-checking.</p>
+<h3>🛠 Weekend side-project idea — ranked #1</h3>
+<p style="line-height:1.55;"><b>Build a folder tripwire for your agents.</b> A tiny watcher that alerts you whenever a new instruction file (AGENTS.md, .cursorrules, MCP server config) appears in a folder, and shows you exactly what it would have told your agent before you run anything there. One weekend, one repo, one write-up — and it targets the exact attack class from today's news. Bonus: add a legacy-crypto scan that flags RSA-1024 keys in your projects.</p>
+<h3>🙅 Hyped thing to ignore</h3>
+<p style="line-height:1.55;">"AI broke encryption — change all your passwords." Modern 2048-bit RSA is untouched, no live keys were broken, and the papers are not even peer-reviewed yet. The real story is research speed and legacy systems, not your bank account.</p>
+<h3>✅ Checklist</h3>
+<p style="line-height:1.7;">☐ One idea picked from this briefing<br>
+☐ One action saved with a date<br>
+☐ Stopped launching agents from Downloads / Desktop<br>
+☐ Read the instruction files in one repo you did not write<br>
+☐ Tried Gemini's sketch-to-app on a doodle<br>
+☐ Exported anything you keep in Conductor Cloud before it goes read-only on 13 Nov</p>
+</div>
+
+<h2 style="margin-top:28px;"><span style="display:inline-block;background:#16130E;color:#FFFBF2;padding:6px 10px;font-family:Courier,monospace;">05</span> SOURCES</h2>
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;font-size:14px;line-height:1.7;">
+<p>DeepMind RSA + .txt hijack + Meta + markets · <a href="https://siliconnoon.com/today-in-ai-november-7-2026/" style="color:#2563EB;">siliconnoon.com</a> · <a href="https://thedailyfledgling.click/" style="color:#2563EB;">thedailyfledgling.click</a> · <a href="https://www.preciseimpact.ai/briefing/ai-news-digest-2026-11-07" style="color:#2563EB;">preciseimpact.ai</a><br>
+Memory Trap + auditor study + Meta Spaces · <a href="https://www.mindpattern.ai/briefings/2026-11-07" style="color:#2563EB;">mindpattern.ai</a><br>
+GitHub trending · <a href="https://ageshio.dev/" style="color:#2563EB;">ageshio.dev</a> · <a href="https://www.ghtrends.dev/daily/2026-11-07/" style="color:#2563EB;">ghtrends.dev</a> · <a href="https://gitdiscover.org/" style="color:#2563EB;">gitdiscover.org</a><br>
+Social pulse: DeepMind RSA explainers across Instagram and Threads on 7 Nov 2026 — @andru, @ctrlcare_project, @austinatneuko, @aiassistantstore, @djcro.man and @smallsakasmls.</p>
+<p style="color:#6B6558;font-family:Courier,monospace;font-size:12px;">Figures are as reported by the sources above. Working papers cited are not yet peer-reviewed; proposed deals and reported prices are not closed outcomes. See you tomorrow, same time — 9 AM IST. ☀</p>
+</div>

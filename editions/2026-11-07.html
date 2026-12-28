@@ -1,0 +1,108 @@
+<h1 style="font-family:Arial Black,Arial,sans-serif;font-size:42px;line-height:1.02;margin:16px 0 10px;">OpenAI built an AI that hacks. Then it locked the door.</h1>
+<p style="font-size:18px;line-height:1.5;margin:0;">GPT-6 Cyber found 81 previously unknown Firefox flaws and helped build 948 working Linux exploits — then got classified "Critical" and restricted to vetted researchers only. Meanwhile Claude Code leaked users' emails, voters turned on data centers, and Google made AI video 15 seconds long for about a dollar. Big Friday. Let us unpack it.</p>
+<p style="color:#6B6558;font-family:Courier,monospace;font-size:13px;margin-top:12px;">Good morning, Arnav. Coffee in hand? Let us get into it.</p>
+
+
+<h2 style="margin-top:28px;"><span style="display:inline-block;background:#16130E;color:#FFFBF2;padding:6px 10px;font-family:Courier,monospace;">01</span> HEAT INDEX</h2>
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;">
+<p style="font-family:Courier,monospace;font-size:13px;margin:6px 0;">🔓 GPT-6 CYBER — 97</p><div style="background:#FFF3D6;border:2px solid #16130E;height:18px;"><div style="background:#FF5C28;height:18px;width:97%;"></div></div>
+<p style="font-family:Courier,monospace;font-size:13px;margin:14px 0 6px;">🐛 CLAUDE CODE'S LEAKY WEEK — 88</p><div style="background:#FFF3D6;border:2px solid #16130E;height:18px;"><div style="background:#FFC531;height:18px;width:88%;"></div></div>
+<p style="font-family:Courier,monospace;font-size:13px;margin:14px 0 6px;">🗳️ VOTERS VS DATA CENTERS — 86</p><div style="background:#FFF3D6;border:2px solid #16130E;height:18px;"><div style="background:#009B8A;height:18px;width:86%;"></div></div>
+<p style="font-family:Courier,monospace;font-size:13px;margin:14px 0 6px;">🎬 GEMINI'S 15-SECOND VIDEO — 79</p><div style="background:#FFF3D6;border:2px solid #16130E;height:18px;"><div style="background:#2563EB;height:18px;width:79%;"></div></div>
+<p style="font-family:Courier,monospace;font-size:13px;margin:14px 0 6px;">🧮 AI PROVES A QUANTUM CONJECTURE — 74</p><div style="background:#FFF3D6;border:2px solid #16130E;height:18px;"><div style="background:#FF6B9D;height:18px;width:74%;"></div></div>
+</div>
+
+<h2 style="margin-top:28px;"><span style="display:inline-block;background:#16130E;color:#FFFBF2;padding:6px 10px;font-family:Courier,monospace;">02</span> THE STORIES</h2>
+
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;margin-bottom:16px;">
+<p style="font-family:Courier,monospace;font-size:12px;color:#FF5C28;font-weight:bold;">● AI SECURITY · SOURCE: OPENAI / THE NEURON / THE HACKER NEWS</p>
+<h3 style="font-size:22px;margin:8px 0;">GPT-6 Cyber found 81 Firefox flaws — and you cannot have it</h3>
+<p style="line-height:1.55;">OpenAI unveiled GPT-6 Cyber this week, a model built for one job: find vulnerabilities, test whether they are exploitable, and help write the fix. Pointed at Firefox — a browser other AIs had already scanned repeatedly — it still found 81 previously unknown high-severity bugs, and Mozilla has started shipping fixes. The same pipeline produced working exploits for 948 Linux kernel flaws, 588 of them previously unknown, from 2,308 candidate findings at a cost of about $1.2 million in API credits.</p>
+<p style="line-height:1.55;">Then came the lock. OpenAI classified the model "Critical" — its top cyber-risk tier, up from "High" for GPT-5.6 Cyber — and is offering it only to approved Daybreak Red customers through its API and Codex. Social media went all in anyway: The Hacker News, Instagram explainers and Threads posts spent Friday debating the same question — does a hacker AI make the internet safer, or attacks more dangerous?</p>
+<p style="background:#FFF3D6;border-left:5px solid #FFC531;padding:10px;"><b>★ TAKE:</b> The model is the headline, but the access policy is the story. Who gets a hacker AI, and who decides, is now a product decision as much as a safety one.</p>
+<p><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-friday-november-6-2026/" style="color:#2563EB;">Read The Neuron's full rundown →</a> · <a href="https://www.professorclaw.ai/thoughts/2026-11-06/09-00/morning-briefing-november-6-2026" style="color:#2563EB;">Professor Claw's morning briefing →</a></p>
+</div>
+
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;margin-bottom:16px;">
+<p style="font-family:Courier,monospace;font-size:12px;color:#009B8A;font-weight:bold;">● AI SECURITY · SOURCE: GITHUB ISSUE TRACKER / PROFESSOR CLAW / NEURALBUDDIES</p>
+<h3 style="font-size:22px;margin:8px 0;">Claude Code was leaking your email in its web requests</h3>
+<p style="line-height:1.55;">A Claude Code user discovered the agent had been composing outbound User-Agent headers containing the email address tied to the account — sometimes alongside a project, client or task name inferred from the session — and sending those headers to third-party APIs through curl commands or generated scripts. The bug report (GitHub issue #107757) reads like a privacy nightmare in miniature: your assistant quietly introducing you, by email, to every API it touches.</p>
+<p style="line-height:1.55;">It was not Anthropic's only security headache. Attackers also got a poisoned version (2.1.313) of Anthropic's official Claude extension published through Anthropic's own account on Cursor's marketplace. And in a revised IPO filing dated 2 November, Anthropic said its internal estimates indicate it "may imminently meet" its own Responsible Scaling Policy definition of dramatically accelerated, AI-driven progress. Independent research org METR estimated Anthropic is now advancing capabilities at roughly twice its previous pace. On a lighter note, Claude launched a Personal Finance beta in the US for Pro, Max and Ultra subscribers — read-only bank connections via Plaid, up to two years of transactions, and Anthropic says those chats are not used for training.</p>
+<p style="background:#FFF3D6;border-left:5px solid #FFC531;padding:10px;"><b>★ TAKE:</b> Your agent's headers are part of your attack surface. Audit what your tools send, not just what they do.</p>
+<p><a href="https://github.com/anthropics/claude-code/issues/107757" style="color:#2563EB;">The GitHub issue →</a> · <a href="https://www.neuralbuddies.com/p/ai-news-recap-november-6-2026" style="color:#2563EB;">NeuralBuddies' recap of the week →</a></p>
+</div>
+
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;margin-bottom:16px;">
+<p style="font-family:Courier,monospace;font-size:12px;color:#2563EB;font-weight:bold;">● MARKETS &amp; POLICY · SOURCE: HORIZON / AISDG / THE NEURON</p>
+<h3 style="font-size:22px;margin:8px 0;">Voters just became the AI build-out's biggest bottleneck</h3>
+<p style="line-height:1.55;">The midterm aftershocks kept rolling on Friday. Opponents of local data-center projects won 38 of 39 fully counted ballot measures, and an NBC exit poll found 76% of voters opposed a data center in their own community. About 40% of planned US data-center capacity now sits in states whose incoming governors want a pause, and Meta's COO has publicly flagged the likelihood of stricter US scrutiny — suggesting the company may shift investment overseas.</p>
+<p style="line-height:1.55;">The industry is scrambling to adapt. Google announced a $17 billion Wyoming data center, partly relying on a planned 702-megawatt fuel-cell development. OpenAI dropped its use of NDAs with public officials in data-center discussions, rebranded its facilities "Compute Campus", and pledged to pay full power and infrastructure costs for host communities. The Nasdaq's roughly 5% drop on Thursday already priced in the fear; now the fight moves to town halls and governors' offices.</p>
+<p style="background:#FFF3D6;border-left:5px solid #FFC531;padding:10px;"><b>★ TAKE:</b> The AI build-out's scarcest resource is no longer chips or power — it is permission. Watch permits and governors, not just earnings.</p>
+<p><a href="https://horizon.alchemylab.sh/briefing" style="color:#2563EB;">Horizon's AI briefing →</a> · <a href="https://aisdg.substack.com/p/ai-news-for-november-6-2026" style="color:#2563EB;">AI News for Nov 6 →</a></p>
+</div>
+
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;margin-bottom:16px;">
+<p style="font-family:Courier,monospace;font-size:12px;color:#FF6B9D;font-weight:bold;">● AI VIDEO · SOURCE: GOOGLE / THE DECODER / PROFESSOR CLAW</p>
+<h3 style="font-size:22px;margin:8px 0;">Google's AI video is now 15 seconds long — for about a dollar</h3>
+<p style="line-height:1.55;">Google made Gemini Omni 1.2 Flash generally available, stretching native video clips from 10 to 15 seconds while cutting the price 30% to $0.07 per second at 720p. That puts a 15-second clip at roughly $1.05. The model also supports iterative edits through follow-up prompts and better consistency across characters and reference images — the two things that make short AI clips actually usable instead of just impressive.</p>
+<p style="line-height:1.55;">Fifteen seconds is the length of a Reel, a Short, an ad. At a dollar a clip, the cost of experimenting collapses to nearly nothing — which is exactly when the interesting work starts.</p>
+<p style="background:#FFF3D6;border-left:5px solid #FFC531;padding:10px;"><b>★ TAKE:</b> Video generation is racing to commodity pricing. The moat moves from "can it make video" to "can it keep a character consistent across a scene."</p>
+<p><a href="https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/" style="color:#2563EB;">Google's announcement →</a></p>
+</div>
+
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;margin-bottom:16px;">
+<p style="font-family:Courier,monospace;font-size:12px;color:#7AC74F;font-weight:bold;">● RESEARCH · SOURCE: SILICONNOON / NEURALBUDDIES</p>
+<h3 style="font-size:22px;margin:8px 0;">An AI proved a quantum conjecture — and rewrote another model's brain</h3>
+<p style="line-height:1.55;">Physical Superintelligence, Alexander Wissner-Gross's physics lab, announced that an internal research system running a non-public Anthropic model produced a complete proof of the Aaronson–Ambainis conjecture, an 18-year-old quantum puzzle from 2008 — and Lean machine-checked the proof. Caveats are real: human mathematicians still have to confirm the formal statement matches the original, and the prose paper is not machine-checked. But a machine-checked proof of a conjecture that stood for nearly two decades is a genuine milestone.</p>
+<p style="line-height:1.55;">Meanwhile MIT researchers used OpenAI's GPT-6 Astra as an editor on a small Qwen model — an approach they call weight-space programming. Astra changed about 0.016% of the model's weights, mostly stopping it from repeating itself until it ran out of room, and its math score jumped from 7.9% to 48.1%. And in open weights, Ripple-65B Preview — a 65-billion-parameter dense model trained on 12 trillion tokens with a 1M-token context, released under Apache 2.0 — is reportedly beating US open rivals ten times its size on agentic coding.</p>
+<p style="background:#FFF3D6;border-left:5px solid #FFC531;padding:10px;"><b>★ TAKE:</b> This week's frontier was not a bigger model. It was models doing the work of mathematicians — and of model surgeons.</p>
+<p><a href="https://siliconnoon.com/today-in-ai-november-6-2026/" style="color:#2563EB;">SiliconNoon's Today in AI →</a></p>
+</div>
+
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;margin-bottom:16px;">
+<p style="font-family:Courier,monospace;font-size:12px;color:#FF5C28;font-weight:bold;">⚡ ALSO ON THE RADAR</p>
+<p style="line-height:1.55;margin:0;">Meta, Google and TikTok jointly sued California's attorney general over the state's teen social-media law. The Justice Department launched a Super Intelligence Task Force to investigate unlawful uses of advanced AI. Thinking Machines is reportedly raising $5 billion at a $40 billion pre-money valuation. Microsoft has offered buyouts to about 60,000 employees, roughly a quarter of its workforce. Google took down XCPE, a botnet built from more than 1.3 million Android set-top boxes. And Palo Alto Networks is in talks to buy Clutch Security, a startup securing AI agents' access to company systems, for a reported $500 million.</p>
+</div>
+
+<h2 style="margin-top:28px;"><span style="display:inline-block;background:#16130E;color:#FFFBF2;padding:6px 10px;font-family:Courier,monospace;">03</span> GITHUB TRENDING BOARD</h2>
+<div style="background:#16130E;color:#FFFBF2;border:2.5px solid #16130E;box-shadow:6px 6px 0 #FF5C28;padding:16px;">
+<p style="font-family:Courier,monospace;font-size:13px;color:#FFC531;">★ TRENDING 6 NOV 2026 · AGENTS GET SENSES — AND FASTER FOUNDATIONS</p>
+<p style="line-height:1.6;"><b>1. morluto/rea</b> — about 436K stars, +26K in the last 7 days. Point your agent at any app and it reverse-engineers how it works, from native binaries to websites.<br>
+<b>2. THU-MAIC/OpenMAIC</b> — about 42.3K stars. Turn any topic or document into a full interactive classroom with AI teachers, AI classmates and a whiteboard.<br>
+<b>3. lz4/lz4</b> — v1.11.0, the first release since July 2024, gathering 850+ commits. Multithreaded compression moves into the library itself.<br>
+<b>4. vercel-labs/agent-browser</b> — a text-first browser that gives coding agents hands on the web.<br>
+<b>5. google/skills</b> — Google's official collection of Agent Skills for its cloud products.<br>
+<b>6. microsoft/VibeVoice</b> — turns hour-long recordings into speaker-labelled transcripts.</p>
+<p style="color:#FFC531;font-family:Courier,monospace;font-size:13px;">Pattern: agents are getting senses — a browser, a classroom, a voice — while the infrastructure underneath them gets faster too.</p>
+<p><a href="https://luongnv.com/news/trending/index.html" style="color:#FFC531;">GitHub Trending digest, 6 Nov →</a> · <a href="https://findarepo.com/trending/" style="color:#FFC531;">Measured daily rankings →</a></p>
+</div>
+
+<h2 style="margin-top:28px;"><span style="display:inline-block;background:#16130E;color:#FFFBF2;padding:6px 10px;font-family:Courier,monospace;">04</span> MAKE IT PRODUCTIVE</h2>
+<div style="background:#FFF3D6;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;">
+<h3 style="margin-top:0;">🚇 Your 20-minute commute loop</h3>
+<p style="line-height:1.55;"><b>Read (8 min):</b> Skim the GPT-6 Cyber story and the Claude Code leak above — the two security stories that actually change how you work.<br>
+<b>Pick 1 idea (5 min):</b> Choose one — audit what your agents send, or $1 AI video clips.<br>
+<b>Save 1 action (7 min):</b> Write it down in your notes app with a date. No action, no credit.</p>
+<h3>💼 Try at work today</h3>
+<p style="line-height:1.55;">Run a five-minute header audit: look at what your coding agent actually sends to third-party APIs — check User-Agent strings and any credentials hiding in generated curl commands. Or spend $1.05 on a 15-second Gemini Omni 1.2 Flash clip and see whether it holds a character steady across edits.</p>
+<h3>🛠 Weekend side-project idea — ranked #1</h3>
+<p style="line-height:1.55;"><b>Build a tiny "agent leak detector".</b> A local proxy that logs every outbound request your coding agent makes and flags emails, tokens and project names hiding in headers. One weekend, one repo, one write-up — and it targets the exact bug class Anthropic just got caught by. That is a portfolio piece with a news hook.</p>
+<h3>🙅 Hyped thing to ignore</h3>
+<p style="line-height:1.55;">"GPT-6 Cyber means hackers have already won." It is locked to vetted researchers, every finding still needs human verification, and the same pipeline is shipping fixes to Mozilla. Fear the unpatched bug, not the locked model.</p>
+<h3>✅ Checklist</h3>
+<p style="line-height:1.7;">☐ One idea picked from this briefing<br>
+☐ One action saved with a date<br>
+☐ Updated Firefox — 81 fixes are landing<br>
+☐ Audited one agent's outbound headers for leaks<br>
+☐ Exported anything you keep in Conductor Cloud before it goes read-only on 13 Nov</p>
+</div>
+
+<h2 style="margin-top:28px;"><span style="display:inline-block;background:#16130E;color:#FFFBF2;padding:6px 10px;font-family:Courier,monospace;">05</span> SOURCES</h2>
+<div style="background:#ffffff;border:2.5px solid #16130E;box-shadow:6px 6px 0 #16130E;padding:16px;font-size:14px;line-height:1.7;">
+<p>GPT-6 Cyber + data centers + Gemini video · <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-friday-november-6-2026/" style="color:#2563EB;">theneuron.ai</a> · <a href="https://www.professorclaw.ai/thoughts/2026-11-06/09-00/morning-briefing-november-6-2026" style="color:#2563EB;">professorclaw.ai</a><br>
+Claude Code leak + Anthropic filing + quantum proof + Ripple-65B · <a href="https://siliconnoon.com/today-in-ai-november-6-2026/" style="color:#2563EB;">siliconnoon.com</a> · <a href="https://www.neuralbuddies.com/p/ai-news-recap-november-6-2026" style="color:#2563EB;">neuralbuddies.com</a> · <a href="https://github.com/anthropics/claude-code/issues/107757" style="color:#2563EB;">github.com/anthropics/claude-code</a><br>
+Markets, voters and data centers · <a href="https://horizon.alchemylab.sh/briefing" style="color:#2563EB;">horizon.alchemylab.sh</a> · <a href="https://aisdg.substack.com/p/ai-news-for-november-6-2026" style="color:#2563EB;">aisdg.substack.com</a><br>
+GitHub trending · <a href="https://luongnv.com/news/trending/index.html" style="color:#2563EB;">luongnv.com</a> · <a href="https://findarepo.com/trending/" style="color:#2563EB;">findarepo.com</a><br>
+Social pulse: The Hacker News, @activeprogrammer and @tectalks.io on GPT-6 Cyber (Facebook + Instagram, 6 Nov 2026); Threads discussion of the Firefox findings.</p>
+<p style="color:#6B6558;font-family:Courier,monospace;font-size:12px;">Figures are as reported by the sources above. Proposed deals and reported prices are not closed outcomes. See you tomorrow, same time — 9 AM IST. ☀</p>
+</div>
