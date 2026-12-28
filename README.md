@@ -3,6 +3,8 @@
 Daily tech briefing feed, published with GitHub Pages at
 https://arnav17sharma.github.io/tech-hot-topics-feed/
 
+![Tech Hot Topics Feed landing page](assets/landing.png)
+
 ## Structure
 
 The site is a lightweight template plus day-wise content. No edition
