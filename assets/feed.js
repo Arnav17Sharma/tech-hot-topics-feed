@@ -262,3 +262,82 @@
 
   window.addEventListener('hashchange', route);
 })();
+
+/* ---------- sticky subscribe (top-right) ---------- */
+(function () {
+  var btn = document.getElementById('subscribeBtn');
+  var panel = document.getElementById('subscribePanel');
+  var form = document.getElementById('subscribeForm');
+  if (!btn || !panel || !form) return;
+  var tzSelect = document.getElementById('subTimezone');
+  var msg = document.getElementById('subscribeMsg');
+  var submit = document.getElementById('subscribeSubmit');
+
+  var detected = '';
+  try { detected = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  var zones = [];
+  try { zones = Intl.supportedValuesOf('timeZone'); } catch (e) {}
+  if (!zones.length) {
+    zones = ['Asia/Calcutta', 'Asia/Dubai', 'Asia/Singapore', 'Asia/Tokyo',
+      'Australia/Sydney', 'Europe/London', 'Europe/Berlin', 'America/New_York',
+      'America/Chicago', 'America/Denver', 'America/Los_Angeles', 'UTC'];
+  }
+  if (detected && zones.indexOf(detected) === -1) zones.unshift(detected);
+  zones.forEach(function (z) {
+    var o = document.createElement('option');
+    o.value = z;
+    o.textContent = z.replace(/_/g, ' ');
+    if (z === detected) o.selected = true;
+    tzSelect.appendChild(o);
+  });
+
+  function toggle(open) {
+    panel.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (open) document.getElementById('subEmail').focus();
+  }
+  btn.addEventListener('click', function () { toggle(panel.hidden); });
+  document.getElementById('subscribeClose').addEventListener('click', function () {
+    toggle(false);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !panel.hidden) toggle(false);
+  });
+  document.addEventListener('click', function (e) {
+    if (!panel.hidden && !panel.contains(e.target) && e.target !== btn) toggle(false);
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (document.getElementById('subHoney').value) return; /* bot trap */
+    var email = document.getElementById('subEmail').value.trim();
+    var time = document.getElementById('subTime').value || '09:00';
+    var tz = tzSelect.value;
+    submit.disabled = true;
+    msg.textContent = 'Subscribing…';
+    fetch('https://formsubmit.co/ajax/arnavsharma.muse@gmail.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({
+        email: email,
+        delivery_time: time,
+        timezone: tz,
+        _subject: 'Tech Hot Topics feed subscription',
+        _template: 'table',
+        _captcha: 'false'
+      })
+    }).then(function (r) { return r.json(); }).then(function (data) {
+      if (data && (data.success === 'true' || data.success === true)) {
+        msg.textContent = 'You’re in! Your first edition arrives at ' + time +
+          ' (' + tz.replace(/_/g, ' ') + ').';
+        form.reset();
+        tzSelect.value = tz;
+        document.getElementById('subTime').value = time;
+      } else {
+        throw new Error('rejected');
+      }
+    }).catch(function () {
+      msg.textContent = 'That didn’t go through — please try again in a minute.';
+    }).then(function () { submit.disabled = false; });
+  });
+})();

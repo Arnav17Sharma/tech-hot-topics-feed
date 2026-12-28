@@ -10,8 +10,31 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&amp;family=JetBrains+Mono:wght@600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/feed.css">
+<link rel="stylesheet" href="assets/subscribe.css">
 </head>
 <body>
+<button class="subscribe-btn" id="subscribeBtn" aria-expanded="false" aria-controls="subscribePanel">✉ Subscribe</button>
+<div class="subscribe-panel" id="subscribePanel" hidden role="dialog" aria-label="Subscribe to the daily feed">
+  <button class="subscribe-close" id="subscribeClose" aria-label="Close">×</button>
+  <h2>Get this every morning.</h2>
+  <p>The daily tech brief by email, at your time, in your timezone. Free, unsubscribe anytime.</p>
+  <form id="subscribeForm">
+    <label>Email
+      <input type="email" id="subEmail" required placeholder="you@example.com" autocomplete="email">
+    </label>
+    <div class="row">
+      <label>Delivery time
+        <input type="time" id="subTime" value="09:00" required>
+      </label>
+      <label>Timezone
+        <select id="subTimezone" required></select>
+      </label>
+    </div>
+    <input type="text" id="subHoney" class="subscribe-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button type="submit" class="subscribe-submit" id="subscribeSubmit">Subscribe</button>
+    <p class="subscribe-msg" id="subscribeMsg" role="status"></p>
+  </form>
+</div>
 <div class="topbar">
   <span><b>Daily Brief</b><span class="dotsep">  •  </span>Tech Hot Topics</span>
   <span>New edition every day · 9:00 AM IST</span>
