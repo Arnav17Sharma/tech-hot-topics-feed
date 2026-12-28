@@ -28,3 +28,13 @@ content is hardcoded into the page.
 
 The homepage loads the shell, stylesheet, script, and manifest only
 (about 150 KB before compression); a full edition loads only when opened.
+
+## Subscriptions
+
+The sticky Subscribe button (top-right, stays on scroll) posts to a small
+Google Apps Script backend owned by this project — source in
+`subscribe-backend/Code.gs`, deployed as a web app on the
+arnavsharma.muse@gmail.com Google account. Signups (email, preferred
+delivery time, timezone) are stored in a Google Sheet on that account,
+never in this repo. A scheduled job reads the list with a shared secret
+and emails each subscriber the daily edition at their chosen local time.

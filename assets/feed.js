@@ -315,19 +315,20 @@
     var tz = tzSelect.value;
     submit.disabled = true;
     msg.textContent = 'Subscribing…';
-    fetch('https://formsubmit.co/ajax/arnavsharma.muse@gmail.com', {
+    /* Own backend: Google Apps Script on arnavsharma.muse@gmail.com
+       (source in subscribe-backend/Code.gs). text/plain avoids a CORS
+       preflight, which Apps Script web apps do not answer. */
+    fetch('https://script.google.com/macros/s/AKfycbxlx64TFpXgf3_uJv26MChIweiRqL0LU88MNeysbcTuZ1RTHP-80WrbN-ql8Sh9zcGk/exec', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
       body: JSON.stringify({
         email: email,
         delivery_time: time,
         timezone: tz,
-        _subject: 'Tech Hot Topics feed subscription',
-        _template: 'table',
-        _captcha: 'false'
+        honey: document.getElementById('subHoney').value
       })
     }).then(function (r) { return r.json(); }).then(function (data) {
-      if (data && (data.success === 'true' || data.success === true)) {
+      if (data && data.ok === true) {
         msg.textContent = 'You’re in! Your first edition arrives at ' + time +
           ' (' + tz.replace(/_/g, ' ') + ').';
         form.reset();
