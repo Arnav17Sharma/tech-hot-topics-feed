@@ -1,6 +1,36 @@
 {
  "editions": [
   {
+   "date": "2026-12-29",
+   "dow": "Tue",
+   "dowFull": "Tuesday",
+   "day": "29",
+   "month": "Dec 2026",
+   "color": "c-lime",
+   "kicker": "🕵️ TUESDAY · TRUST, AUDITED · ~5 min",
+   "headline": "576 servers in court. A hidden scanner removed.",
+   "summary": "Singapore charged Megaspeed over 576 Nvidia H800 servers worth $161.84m, and Anthropic pulled a hidden Claude Desktop scanner after backlash. China tabled an 81-article draft AI law while ex-researchers filed sworn safety declarations against OpenAI and Anthropic.",
+   "stories": [
+    "<b>⚖️ MEGASPEED CHARGED</b> — 576 H800 servers, $161.84m; criminal-proceeds charges, adjourned 22 Feb 2027, allegations unproven.",
+    "<b>🕵️ UMBER FINCH REMOVED</b> — Hidden Claude Desktop scanner pulled in 28 Dec builds; Anthropic says it never read chats.",
+    "<b>📜 CHINA DRAFT AI LAW</b> — 81 articles, first reading, text unpublished; plus sworn safety declarations vs OpenAI/Anthropic."
+   ],
+   "tags": [
+    "AI",
+    "Security",
+    "Chips",
+    "India",
+    "Social"
+   ],
+   "cats": [
+    "ai",
+    "security",
+    "chips"
+   ],
+   "search": "Megaspeed Nvidia H800 Singapore Umber Finch Anthropic China AI law Halo2Shell Mistral Vibe India trillion parameter Agent-Reach",
+   "extra": null
+  },
+  {
    "date": "2026-12-28",
    "dow": "Monday",
    "dowFull": "Monday",
