@@ -1,6 +1,36 @@
 {
  "editions": [
   {
+   "date": "2026-12-30",
+   "dow": "Wed",
+   "dowFull": "Wednesday",
+   "day": "30",
+   "month": "Dec 2026",
+   "color": "c-orange",
+   "kicker": "🔓 WEDNESDAY · LEAKS & SUMMONS · ~5 min",
+   "headline": "Gemini code stolen. Five CEOs summoned.",
+   "summary": "Google confirmed an attacker copied code from two Gemini 4 models over Christmas, and Meta's AI chief apologised for leaked audio calling humans stupid. Congress will put five AI CEOs in one hearing room on 9 Feb 2027, while Citrix and Ansible customers were told to rotate everything.",
+   "stories": [
+    "<b>🔓 GEMINI 4 CODE STOLEN</b> — Employee-credential breach 24–25 Dec; Hydrogen + Carbon code copied, weights question unanswered.",
+    "<b>🎙️ WANG AUDIO LEAK</b> — Meta AI chief apologised after NYT leaked retreat audio; ~59k Instagram likes as reported.",
+    "<b>🏛️ FIVE CEOS SUMMONED</b> — Amodei, Pichai, Zuckerberg, Altman, Musk testify 9 Feb 2027; agenda unpublished."
+   ],
+   "tags": [
+    "AI",
+    "Security",
+    "Chips",
+    "India",
+    "Social"
+   ],
+   "cats": [
+    "ai",
+    "security",
+    "chips"
+   ],
+   "search": "Gemini 4 Hydrogen Carbon code stolen Alexandr Wang leaked audio AI CEOs hearing Moore Threads S6000 Citrix Ansible Galaxy Bengaluru waiter Decepticon",
+   "extra": null
+  },
+  {
    "date": "2026-12-29",
    "dow": "Tue",
    "dowFull": "Tuesday",
