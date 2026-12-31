@@ -1,6 +1,36 @@
 {
  "editions": [
   {
+   "date": "2026-12-31",
+   "dow": "Thu",
+   "dowFull": "Thursday",
+   "day": "31",
+   "month": "Dec 2026",
+   "color": "c-teal",
+   "kicker": "🥂 THURSDAY · DISTILLATION & DRIVING · ~5 min",
+   "headline": "Grok drank Claude. LLMs learned to drive.",
+   "summary": "The NYT says SpaceX engineers secretly distilled Claude into Grok until Anthropic cut access, and Musk calls it negligible. Oracle may borrow $15.7B to buy OpenAI's Jalapeño chips and lease them back, while frontier LLMs drove real cars perfectly — at walking pace.",
+   "stories": [
+    "<b>🥃 GROK DISTILLED CLAUDE</b> — NYT: ~100k Claude coding outputs over a year; access cut, Musk disputes framing.",
+    "<b>🌶️ ORACLE'S $15.7B CHIP LOOP</b> — Reported Broadcom loan to buy OpenAI Jalapeño chips and lease them back; unverified.",
+    "<b>🚗 LLMS DRIVE, SLOWLY</b> — GPT-6 Astra and Gemini 4 Carbon aced cone courses; Gemini took 26–49 minutes."
+   ],
+   "tags": [
+    "AI",
+    "Chips",
+    "Robots",
+    "Security",
+    "India"
+   ],
+   "cats": [
+    "ai",
+    "chips",
+    "security"
+   ],
+   "search": "SpaceX Claude distillation Grok Musk Oracle Broadcom Jalapeno GPT-6 Astra Gemini 4 Carbon DrivingBench Qwen-Image-3.5 Qwen-Audio-4 Xiaomi-Robotics-2 SeedWorld HaloPSA TinyASR cursor plugins",
+   "extra": null
+  },
+  {
    "date": "2026-12-30",
    "dow": "Wed",
    "dowFull": "Wednesday",
