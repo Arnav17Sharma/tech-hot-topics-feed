@@ -1,6 +1,36 @@
 {
  "editions": [
   {
+   "date": "2027-01-01",
+   "dow": "Fri",
+   "dowFull": "Friday",
+   "day": "1",
+   "month": "Jan 2027",
+   "color": "c-yellow",
+   "kicker": "🎆 FRIDAY · NEW MODELS, NEW RULES · ~5 min",
+   "headline": "Grok 5 drops. Chips get a law.",
+   "summary": "SpaceX launched Grok 5 beta overnight — 60 on Artificial Analysis, still behind the leaders — while a four-person team open-weighted the 2.66T-parameter River-1. From today, US chip exports to China are governed by a new law, and an iPhone drive-by exploit kit says update now.",
+   "stories": [
+    "<b>🚀 GROK 5 BETA</b> — AA Index 60, #1 on AA-Briefcase; Ultra now, API half-price in beta.",
+    "<b>🌊 RIVER-1 OPEN WEIGHTS</b> — 2.66T params, 5.3TB checkpoint, 4 people in ~60 days; vendor scores only.",
+    "<b>⚖️ CHIP EXPORT LAW, DAY ONE</b> — Blackwell to China barred, H200 licensable, $1.2M per violation."
+   ],
+   "tags": [
+    "AI",
+    "Chips",
+    "Security",
+    "India",
+    "Policy"
+   ],
+   "cats": [
+    "ai",
+    "chips",
+    "security"
+   ],
+   "search": "Grok 5 SpaceX River-1 open weights chip export law Nvidia Blackwell H200 d0wnp0ur iOS Claude Desktop Umber Finch India mature node Greece under-15",
+   "extra": null
+  },
+  {
    "date": "2026-12-31",
    "dow": "Thu",
    "dowFull": "Thursday",
