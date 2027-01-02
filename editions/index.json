@@ -1,6 +1,36 @@
 {
  "editions": [
   {
+   "date": "2027-01-02",
+   "dow": "Sat",
+   "dowFull": "Saturday",
+   "day": "2",
+   "month": "Jan 2027",
+   "color": "c-blue",
+   "kicker": "⚖️ SATURDAY · LAWS, LEAKS & OPEN WEIGHTS · ~5 min",
+   "headline": "AI gets a rulebook. And a leak.",
+   "summary": "China published an 81-article draft AI law with shutdown powers and New York's RAISE Act switched on with a 72-hour incident clock. Anthropic admitted Claude chat titles went to fraud vendor Sift since 2024, while Arcee dropped a 426B open base model.",
+   "stories": [
+    "<b>⚖️ CHINA DRAFT AI LAW</b> — 81 articles, ¥10M top fine, regulators could order AI shut down or destroyed; comment to 29 Jan.",
+    "<b>🕵️ CLAUDE TITLES TO SIFT</b> — chat/project/artifact titles shared June 2024–Dec 2026, all plans; update mobile to 1.260709+.",
+    "<b>🏛️ NY RAISE ACT LIVE</b> — 72-hour incident reporting for large frontier labs, up to $3M penalties, six labs registered."
+   ],
+   "tags": [
+    "AI",
+    "Policy",
+    "Security",
+    "Open Models",
+    "Chips"
+   ],
+   "cats": [
+    "ai",
+    "security",
+    "chips"
+   ],
+   "search": "China AI law draft RAISE Act Anthropic Sift Claude titles Arcee Neo-Flash Plaud breach Relay hack Nuclei ProjectDiscovery Google TPU Nvidia Adani AI",
+   "extra": null
+  },
+  {
    "date": "2027-01-01",
    "dow": "Fri",
    "dowFull": "Friday",
